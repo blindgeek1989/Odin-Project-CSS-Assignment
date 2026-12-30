@@ -1,0 +1,12 @@
+p {
+    text-align: left;
+    font-size: 0rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#main-heading {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+color: beige;
+}
+li {
+    font-size: 1rem;
+}
